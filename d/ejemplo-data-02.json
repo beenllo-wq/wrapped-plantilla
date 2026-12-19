@@ -1,0 +1,13 @@
+{
+ "nombre": "Pablo",
+ "prog": "Data Analytics",
+ "dias": 38,
+ "mes": 3,
+ "clases": 22,
+ "grab": 30,
+ "entregables": 5,
+ "proyecto": false,
+ "noche": 0.31,
+ "finde": 0.15,
+ "cohorte": 18
+}
