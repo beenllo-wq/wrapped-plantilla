@@ -211,12 +211,12 @@ function traj(){
 }
 const FX = {
   cover: `<div class="fx stars"></div><div class="halo" style="width:90%;aspect-ratio:1;right:-30%;top:-6%"></div><div class="pl" style="position:absolute;width:62%;aspect-ratio:1;right:-12%;top:6%;z-index:0">${PLANET}<div class="d26 in">%D26%</div></div><div class="or" style="position:absolute;width:110%;aspect-ratio:1;right:-36%;top:-14.4%;z-index:0">${'%ORB%'}</div>`,
-launch: `<div style="position:absolute;inset:0;background:rgb(6,6,5)"></div><img loading="lazy" decoding="async" class="bgimg launch" src="/img/launch.webp" alt=""><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,5,0) 74%,rgba(6,6,5,.85) 90%,rgb(6,6,5) 100%)"></div><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,0) 38%)"></div>`,
-  fluid: `<img loading="lazy" decoding="async" class="bgimg" src="/img/fluid.webp" alt="" style="object-position:50% 40%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.95) 0,rgba(10,10,10,.8) 13%,rgba(10,10,10,0) 32%,rgba(10,10,10,0) 42%,rgba(10,10,10,.92) 74%,#0b0b0b 100%)"></div>`,
-  ship: `<div style="position:absolute;inset:0;background:rgb(5,5,4)"></div><img loading="lazy" decoding="async" class="bgimg ship" src="/img/ship.webp" alt="" style="opacity:.68"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.55) 52%,rgba(0,0,0,.82) 72%,rgba(0,0,0,.9) 100%)"></div>`,
-  waves: `<div style="position:absolute;inset:0;background:#070707"></div><img loading="lazy" decoding="async" class="bgimg" src="/img/waves.webp" alt="" style="inset:auto;left:0;top:14%;object-position:50% 0"><div style="position:absolute;inset:0;background:linear-gradient(180deg,#070707 0,#070707 14%,rgba(7,7,7,0) 26%)"></div><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,5,0) 74%,rgba(6,6,5,.85) 90%,rgb(6,6,5) 100%)"></div>`,
-  night: `<img loading="lazy" decoding="async" class="bgimg" src="/img/night.webp" alt="" style="object-position:50% 50%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,5,0) 74%,rgba(6,6,5,.85) 90%,rgb(6,6,5) 100%)"></div><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.85) 0,rgba(10,10,10,.4) 14%,rgba(10,10,10,0) 26%)"></div>`,
-  swirl: `<img loading="lazy" decoding="async" class="bgimg" src="/img/swirl.webp" alt="" style="object-position:50% 30%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.9) 0,rgba(10,10,10,.55) 14%,rgba(10,10,10,.15) 30%,rgba(10,10,10,.35) 48%,rgba(10,10,10,.93) 72%,#0b0b0b 100%)"></div>`,
+launch: `<div style="position:absolute;inset:0;background:rgb(6,6,5)"></div><img class="bgimg launch" src="/img/launch.webp" alt=""><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,5,0) 74%,rgba(6,6,5,.85) 90%,rgb(6,6,5) 100%)"></div><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,0) 38%)"></div>`,
+  fluid: `<img class="bgimg" src="/img/fluid.webp" alt="" style="object-position:50% 40%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.95) 0,rgba(10,10,10,.8) 13%,rgba(10,10,10,0) 32%,rgba(10,10,10,0) 42%,rgba(10,10,10,.92) 74%,#0b0b0b 100%)"></div>`,
+  ship: `<div style="position:absolute;inset:0;background:rgb(5,5,4)"></div><img class="bgimg ship" src="/img/ship.webp" alt="" style="opacity:.68"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.55) 52%,rgba(0,0,0,.82) 72%,rgba(0,0,0,.9) 100%)"></div>`,
+  waves: `<div style="position:absolute;inset:0;background:#070707"></div><img class="bgimg" src="/img/waves.webp" alt="" style="inset:auto;left:0;top:14%;object-position:50% 0"><div style="position:absolute;inset:0;background:linear-gradient(180deg,#070707 0,#070707 14%,rgba(7,7,7,0) 26%)"></div><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,5,0) 74%,rgba(6,6,5,.85) 90%,rgb(6,6,5) 100%)"></div>`,
+  night: `<img class="bgimg" src="/img/night.webp" alt="" style="object-position:50% 50%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,5,0) 74%,rgba(6,6,5,.85) 90%,rgb(6,6,5) 100%)"></div><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.85) 0,rgba(10,10,10,.4) 14%,rgba(10,10,10,0) 26%)"></div>`,
+  swirl: `<img class="bgimg" src="/img/swirl.webp" alt="" style="object-position:50% 30%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.9) 0,rgba(10,10,10,.55) 14%,rgba(10,10,10,.15) 30%,rgba(10,10,10,.35) 48%,rgba(10,10,10,.93) 72%,#0b0b0b 100%)"></div>`,
   a: `<div class="fx grid"></div><div class="halo" style="width:120%;aspect-ratio:1;left:-40%;bottom:-40%"></div>`,
   b: `<div class="fx stars"></div><div class="plc" style="position:absolute;width:46%;aspect-ratio:1;right:-10%;top:10%">${PLANET}<div class="d26 in">%D26%</div></div><div class="halo" style="width:70%;aspect-ratio:1;right:-28%;top:0"></div>`,
   y: `<div class="halo" style="width:110%;aspect-ratio:1;right:-40%;top:-30%"></div><div class="plc" style="position:absolute;width:70%;aspect-ratio:1;right:-18%;top:2%">${PLANET_K}<div class="d26 in">%D26%</div></div>`,
@@ -269,6 +269,8 @@ function render(){
   $('bars').innerHTML = list.map(() => '<i><b></b></i>').join('');
   document.querySelectorAll('.logo-wrap svg').forEach(s => s.classList.add('logo'));
   cur = 0; show();
+  /* Fondos: se descargan y descodifican desde el principio, en orden, para que ninguna pantalla aparezca sin su imagen */
+  (async () => { for (const im of $('slides').querySelectorAll('img')) { try { await im.decode(); } catch(e){} } })();
 }
 function show(){
   const sl = [...$('slides').querySelectorAll('.slide')], bars = [...$('bars').querySelectorAll('i')];
@@ -279,7 +281,7 @@ function show(){
   $('cnt').textContent = `${cur+1} / ${sl.length}`;
   $('pv').disabled = cur===0; $('nx').disabled = cur===sl.length-1;
   clearTimeout(rpt); $('rp').classList.remove('on');
-  if (cur===sl.length-1) rpt = setTimeout(() => $('rp').classList.add('on'), 3500);
+  if (cur===sl.length-1) { rpt = setTimeout(() => $('rp').classList.add('on'), 3500); prep(fmt); }
   clearTimeout(timer);
   if (fmt === 'story' && !matchMedia('(prefers-reduced-motion:reduce)').matches) timer = setTimeout(() => go(1, true), 6000);
 }
@@ -328,7 +330,7 @@ async function renderAll(f){
     await Promise.all([...c.querySelectorAll('img')].map(im => im.decode().catch(()=>{})));
     const b = await htmlToImage.toBlob(c, {pixelRatio: 1080 / w, fontEmbedCSS: FONTCSS});
     wrap.remove();
-    await new Promise(r => setTimeout(r, 150));
+    await new Promise(r => ('requestIdleCallback' in window) ? requestIdleCallback(() => r(), {timeout:600}) : setTimeout(r, 300));
     out.push(new File([b], `wrapped2026-${f==='story'?'historia':'linkedin'}-${i+1}.png`, {type:'image/png'}));
   }
   return out;
@@ -446,7 +448,6 @@ D26 = dots26();
     ME = await r.json();
     $('hello').textContent = 'Hola, ' + ME.nombre + '. Este es tu año.';
     render(); label();
-    setTimeout(() => { const go2 = () => { prep(fmt); prep(fmt==='story'?'post':'story'); }; ('requestIdleCallback' in window) ? requestIdleCallback(go2, {timeout:1500}) : go2(); }, 1200);
   } catch (e) {
     $('stage').innerHTML = '<div class="nolink"><h2>Este enlace no es válido</h2><p>Para ver tu Wrapped, abre el enlace personal que te hemos enviado por email.</p><p style="opacity:.7;font-size:14px">Busca en tu correo el email de Nuclio Digital School con el asunto «Tu 2026 en Nuclio».</p></div>';
   }
