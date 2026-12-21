@@ -39,13 +39,31 @@ Si una cifra no existe en vuestra plataforma (por ejemplo, no hay grabaciones), 
    - `TOT`: las cifras globales de la escuela (alumnos, clases, asistencias…) que salen en la pantalla de comunidad.
    - `perfil()`: los perfiles de estudio y sus umbrales.
    - `postText()`: el texto que se copia al compartir en LinkedIn.
-   - Logo, colores (variable `--y`) e imágenes de fondo en `img/`.
+   - La marca (logo, colores, tipografías, imágenes): ver «Cómo poner vuestra marca».
 4. **Publicar** en Vercel (o en cualquier hosting estático): "Add New Project", elegir el repositorio, preset "Other" y "Deploy". El archivo `vercel.json` ya hace que `/<codigo>` abra la web.
 5. **Importar `enlaces.csv` al CRM** en una propiedad de contacto y mandar el email con el enlace personal como token.
+
+## Cómo poner vuestra marca
+
+La plantilla lleva la marca de Nuclio. Antes de publicar, cambiad esto (todo está en `index.html`, salvo las imágenes y las tipografías):
+
+| Qué | Dónde |
+|---|---|
+| **Logo** | La constante `LOGO`: es el SVG del logo, en blanco. Pegad el vuestro en su lugar (en una sola línea, con `fill="white"`). En las pantallas amarillas se pasa a negro solo. |
+| **Color principal** | La variable `--y` (al principio del `<style>`, ahora `#FFC630`). Además, los brillos usan ese mismo amarillo escrito como `rgba(255,198,48,…)`: buscadlo y sustituidlo por vuestro color en formato RGB. |
+| **Tipografías** | Carpeta `fonts/` (Manrope para el texto y Space Mono para las etiquetas). Si cambiáis de letra, cambiad también los `@font-face` y las referencias a `Manrope` y `Space Mono` del CSS. |
+| **Cifras de la escuela** | La constante `TOT` (alumnos, clases, asistencias…), que sale en la pantalla «La tripulación». **Ahora tiene las cifras de Nuclio: cambiadlas sí o sí.** |
+| **Nombre de la escuela en los textos** | Buscad «Nuclio» en `index.html`: aparece en el título de la pestaña, en el texto que se copia para LinkedIn (`postText()`) y en algunos mensajes. |
+| **Cuenta de Instagram** | Buscad `@nuclioschool` (instrucciones para compartir la historia) y poned la vuestra. |
+| **Email de aviso** | El mensaje de «Este enlace no es válido» menciona el email que reciben los alumnos: ajustad el asunto al vuestro. |
+| **Año** | El año aparece en los textos y en el «2026» de puntos de la portada (`dots26()`). Para otra edición, buscad «2026» y cambiadlo. |
+| **Imágenes de fondo** | Carpeta `img/` (formato WebP, unos 720 px de ancho). Son de Nuclio: sustituidlas por las vuestras manteniendo el nombre del archivo, o cambiad los nombres en el objeto `FX`. |
+
+Consejo: haced los cambios, abrid uno de los alumnos de ejemplo y repasad todas las pantallas, en historia y en carrusel, antes de generar los datos reales.
 
 ## Privacidad: tened en cuenta
 
 - **No subáis nunca `enlaces.csv` ni ningún listado con emails** al repositorio.
 - La carpeta `d/` con los datos reales tiene que ir en un **repositorio privado**, porque los nombres de esos archivos son los enlaces personales. Quien tenga acceso al repositorio puede ver el Wrapped de cualquier alumno.
 - La web lleva `noindex` para que no aparezca en buscadores.
-- Las imágenes de fondo de esta plantilla son de Nuclio: comprobad los derechos antes de reutilizarlas.
+- Las imágenes de fondo y el logo de esta plantilla son de Nuclio: no los reutilicéis en vuestra versión.
