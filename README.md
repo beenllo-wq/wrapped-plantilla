@@ -57,7 +57,7 @@ La plantilla lleva la marca de Nuclio. Antes de publicar, cambiad esto (todo est
 | **Cuenta de Instagram** | Buscad `@nuclioschool` (instrucciones para compartir la historia) y poned la vuestra. |
 | **Email de aviso** | El mensaje de «Este enlace no es válido» menciona el email que reciben los alumnos: ajustad el asunto al vuestro. |
 | **Año** | El año aparece en los textos y en el «2026» de puntos de la portada (`dots26()`). Para otra edición, buscad «2026» y cambiadlo. |
-| **Imágenes de fondo** | Carpeta `img/` (formato WebP, unos 720 px de ancho). Son de Nuclio: sustituidlas por las vuestras manteniendo el nombre del archivo, o cambiad los nombres en el objeto `FX`. |
+| **Imágenes de fondo** | Carpeta `img/` (formato WebP, unos 720 px de ancho). Sustituidlas por las vuestras manteniendo el nombre del archivo, o cambiad los nombres en el objeto `FX`. |
 
 Consejo: haced los cambios, abrid uno de los alumnos de ejemplo y repasad todas las pantallas, en historia y en carrusel, antes de generar los datos reales.
 
@@ -66,4 +66,3 @@ Consejo: haced los cambios, abrid uno de los alumnos de ejemplo y repasad todas 
 - **No subáis nunca `enlaces.csv` ni ningún listado con emails** al repositorio.
 - La carpeta `d/` con los datos reales tiene que ir en un **repositorio privado**, porque los nombres de esos archivos son los enlaces personales. Quien tenga acceso al repositorio puede ver el Wrapped de cualquier alumno.
 - La web lleva `noindex` para que no aparezca en buscadores.
-- Las imágenes de fondo y el logo de esta plantilla son de Nuclio: no los reutilicéis en vuestra versión.
