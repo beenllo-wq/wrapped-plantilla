@@ -360,8 +360,8 @@ $('sh').onclick = () => {
   const files = fmt==='story' ? [c.files[cur]] : c.files;
   if (MOBILE) {
     if (fmt==='post') { try { navigator.clipboard.writeText(postText()); } catch(e){} }
-    navigator.share(fmt==='post' ? {files, text: postText()} : {files}).then(() => {
-      if (fmt==='post') $('msg').textContent = 'El texto del post está copiado: pégalo al publicar.';
+    navigator.share({files}).then(() => {
+      if (fmt==='post') $('msg').textContent = 'Recuerda: el texto del post está copiado, pégalo al publicar.';
     }).catch(e => { if (e.name !== 'AbortError') fallback(files); });
     return;
   }
