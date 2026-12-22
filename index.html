@@ -204,10 +204,8 @@ function orbit(txt, dark){
   </svg>`;
 }
 function traj(){
-  return `<svg class="traj" viewBox="0 0 300 40"><defs><linearGradient id="tl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset=".5" stop-color="#FFC630" stop-opacity=".6"/><stop offset="1" stop-color="#FFC630"/></linearGradient>
-  <radialGradient id="th"><stop offset="0" stop-color="#FFC630" stop-opacity=".6"/><stop offset="1" stop-color="#FFC630" stop-opacity="0"/></radialGradient></defs>
-  <rect x="6" y="19" width="272" height="2" rx="1" fill="url(#tl)"/><circle cx="6" cy="20" r="4.5" fill="#141414" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>
-  <circle cx="282" cy="20" r="19" fill="url(#th)"/><circle cx="282" cy="20" r="13" fill="none" stroke="rgba(255,198,48,.5)"/><circle cx="282" cy="20" r="7" fill="#FFC630"/></svg>`;
+  return `<svg class="traj" viewBox="0 0 300 40"><rect x="6" y="19" width="34" height="2" fill="#fff" fill-opacity="0.25"/><rect x="40" y="19" width="34" height="2" fill="#fff" fill-opacity="0.35"/><rect x="74" y="19" width="34" height="2" fill="#FFC630" fill-opacity="0.45"/><rect x="108" y="19" width="34" height="2" fill="#FFC630" fill-opacity="0.55"/><rect x="142" y="19" width="34" height="2" fill="#FFC630" fill-opacity="0.65"/><rect x="176" y="19" width="34" height="2" fill="#FFC630" fill-opacity="0.75"/><rect x="210" y="19" width="34" height="2" fill="#FFC630" fill-opacity="0.88"/><rect x="244" y="19" width="34" height="2" fill="#FFC630" fill-opacity="1"/><circle cx="6" cy="20" r="4.5" fill="#141414" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>
+  <circle cx="282" cy="20" r="19" fill="#FFC630" fill-opacity=".12"/><circle cx="282" cy="20" r="13" fill="none" stroke="rgba(255,198,48,.5)"/><circle cx="282" cy="20" r="7" fill="#FFC630"/></svg>`;
 }
 const FX = {
   cover: `<div class="fx stars"></div><div class="halo" style="width:90%;aspect-ratio:1;right:-30%;top:-6%"></div><div class="pl" style="position:absolute;width:62%;aspect-ratio:1;right:-12%;top:6%;z-index:0">${PLANET}<div class="d26 in">%D26%</div></div><div class="or" style="position:absolute;width:110%;aspect-ratio:1;right:-36%;top:-14.4%;z-index:0">${'%ORB%'}</div>`,
